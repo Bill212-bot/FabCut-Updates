@@ -1,14 +1,16 @@
 {
     "applicationId":  "com.egyair.msdtool",
-    "version":  "1.0.2",
+    "version":  "1.0.3",
     "resourcesURL":  "https://raw.githubusercontent.com/Bill212-bot/FabCut-Updates/main/resources.neu",
     "data":  {
                  "force":  false,
                  "minVersion":  "1.0.0",
                  "notes":  [
-                               "Sign-in screen with user accounts",
-                               "Cloud projects and team view",
-                               "Display fixes"
+                               "cm / inch per row",
+                               "Unsaved work recovery and close confirmation",
+                               "Offline sign-in",
+                               "Access door and Plenum box coming soon",
+                               "EGY AIR worksheet"
                            ]
              }
 }
