@@ -1,16 +1,15 @@
 {
     "applicationId":  "com.egyair.msdtool",
-    "version":  "1.0.3",
+    "version":  "1.1.0",
     "resourcesURL":  "https://raw.githubusercontent.com/Bill212-bot/FabCut-Updates/main/resources.neu",
     "data":  {
                  "force":  false,
                  "minVersion":  "1.0.0",
                  "notes":  [
-                               "cm / inch per row",
-                               "Unsaved work recovery and close confirmation",
-                               "Offline sign-in",
-                               "Access door and Plenum box coming soon",
-                               "EGY AIR worksheet"
+                               "One Save button",
+                               ".fabcut project files",
+                               "Arrow keys move parts in the nest editor",
+                               "Fire damper coming soon"
                            ]
              }
 }
